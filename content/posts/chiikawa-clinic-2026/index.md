@@ -18,6 +18,8 @@ cover:
   relative: true
   hidden: false
 ---
+> **2026年12月11日追記**：ちいかわクリニックの第2弾が12月11日（金）に発売されました。歯なみんなのマスコットなど全グッズの値段は[第2弾の記事](/posts/chiikawa-clinic-2nd-2026/)にまとめています。
+
 ## この記事で分かること
 {{< chat name="エンくん" icon="/images/en-icon.png" direction="left" >}}
 ちいかわがナースになってる！「ちいかわクリニック」って何？いつ買えるの？
